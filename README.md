@@ -209,11 +209,11 @@ MIT License — see [LICENSE](LICENSE)
 
 📺 Latest YouTube Videos
 <!-- BLOG-POST-LIST:START -->
+- [Android Phone as a Security Camera on Your TV!](https://www.youtube.com/watch?v=5S7f98B_02g)
 - [🔴 #BTC українською &lpar;подкаст&rpar;](https://www.youtube.com/watch?v=1pZYIWDKb3s)
 - [How to Open a Bottle Without Getting Your Hands Dirty!](https://www.youtube.com/watch?v=1BELPYep0UQ)
 - [Озвучка Duke Nukem 3D в 1986 — это вам не GTA VI в 2026](https://www.youtube.com/watch?v=NDETFFL_I4c)
 - [I Found a Better Way to Repair Old TV Remote Controls!](https://www.youtube.com/watch?v=24En6Iv5xr0)
-- [Nano Banana 2.1 Just Changed AI Image Editing in Photoshop](https://www.youtube.com/watch?v=9MeMCx05shM)
 <!-- BLOG-POST-LIST:END -->
 
 ---
